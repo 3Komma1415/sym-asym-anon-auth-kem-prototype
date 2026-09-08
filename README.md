@@ -1,8 +1,10 @@
 # Anonymous AKEM reference implementation
 
 This directory implements the tagging mechanism and all three AKEM
-constructions from the paper. It is deliberately self-contained and does not
-change or generate any paper source.
+constructions from the paper.
+
+⚠️ Prototype Disclaimer
+This code is intended solely for research and benchmarking. It is a proof of concept and has not been audited, is not hardened against side-channel attacks, and must not be used in production systems. Please use only in controlled, research, or testing environments.
 
 The concrete building blocks are:
 
@@ -22,9 +24,6 @@ The construction mapping is:
   authenticity
 - `akem_cfsa_ausa.py`: fully redundant CFSA/AUSA construction
 - `benchmark.py`: correctness-checked raw timing collection and plotting
-
-This is a research benchmark, not a wire-compatible or production-hardened
-protocol library.
 
 ## Run the benchmark
 
