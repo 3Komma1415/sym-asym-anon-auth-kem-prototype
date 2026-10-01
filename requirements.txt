@@ -1,2 +1,8 @@
+# Minimum supported versions. Any release at or above these floors should work.
 cryptography>=42.0
 matplotlib>=3.8
+
+# For a bit-for-bit identical environment to the committed reference run in
+# results/reference/, install the exact pinned versions instead:
+#     python3 -m pip install -r requirements-lock.txt
+# See README.md -> "Platform and dependency versions".

@@ -1,3 +1,10 @@
+"""Encapsulation and decapsulation benchmarks for the three AKEM constructions.
+
+Reproduces the performance evaluation in Section 6 and Figure 10 of the paper.
+Writes one CSV and one PNG per construction; see README.md for the mapping from
+these outputs to the figure panels and for how to interpret the CSV columns.
+"""
+
 from __future__ import annotations
 
 import argparse

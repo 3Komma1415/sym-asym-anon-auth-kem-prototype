@@ -1,0 +1,4 @@
+# Exact dependency versions used for the reference run in results/reference/.
+# See README.md -> "Platform and dependency versions".
+cryptography==48.0.0
+matplotlib==3.10.9
