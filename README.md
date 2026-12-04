@@ -10,8 +10,10 @@ Proof-of-concept implementation and performance evaluation for:
 This repository is reference `[Tho26]` in the paper.
 It implements the tagging mechanism of Section 4 and all three AKEM constructions of Section 5, and it reproduces the performance evaluation of Section 6 / Figure 10.
 
+> [!TIP]
 > **Artifact evaluation.** This artifact was evaluated by the [ASIACRYPT 2026 Artifact Evaluation Committee](https://asiacrypt.iacr.org/2026/artifacts.php) and received all three badges: **Artifacts Available**, **Artifacts Functional**, and **Artifacts Reproduced**!
 
+> [!CAUTION]
 > **Prototype disclaimer.** This code exists for research and benchmarking.
 > It is a proof of concept: it has not been audited, it is not hardened against side-channel attacks, and it must not be used in production.
 > Please use it only in controlled research or testing environments.
